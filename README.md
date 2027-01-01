@@ -1,4 +1,11 @@
 # Fab Start 03 · From Light to Thin Film
+
+![Original conceptual project cover](docs/media/project-poster.svg)
+
+*Original conceptual cover; actual application screenshots appear below.*
+
+[![Scientific checks](https://github.com/Hosseinkarbalaei/fab-03-wafer-engineering/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hosseinkarbalaei/fab-03-wafer-engineering/actions/workflows/ci.yml)
+
 [فارسی](README.fa.md) · Independent educational project by **Hosseinkarbalaei**.
 
 [**Download the complete offline presentation**](https://github.com/Hosseinkarbalaei/fab-03-wafer-engineering/releases/download/v0.1.0/Fab-Start-03-Public-Offline.zip) · [Editable full source ZIP](https://github.com/Hosseinkarbalaei/fab-03-wafer-engineering/releases/download/v0.1.0/Fab-Start-03-Public-Source.zip)
