@@ -1,4 +1,11 @@
 # فب استارت ۰۳ | از نور تا فیلم نازک
+
+![پوستر مفهومی اختصاصی پروژه](docs/media/project-poster.svg)
+
+*پوستر مفهومی اصیل؛ تصویر واقعی شبیه‌سازی در بخش پیش‌نمایش‌هاست.*
+
+[![Scientific checks](https://github.com/Hosseinkarbalaei/fab-03-wafer-engineering/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hosseinkarbalaei/fab-03-wafer-engineering/actions/workflows/ci.yml)
+
 [English](README.md) · پروژهٔ آموزشی مستقل Hosseinkarbalaei
 
 [**دانلود ارائهٔ آفلاین کامل**](https://github.com/Hosseinkarbalaei/fab-03-wafer-engineering/releases/download/v0.1.0/Fab-Start-03-Public-Offline.zip) · [دانلود سورس کامل قابل ویرایش](https://github.com/Hosseinkarbalaei/fab-03-wafer-engineering/releases/download/v0.1.0/Fab-Start-03-Public-Source.zip)
