@@ -1,0 +1,126 @@
+{
+  "edition": "public",
+  "assets": [
+    {
+      "filename": "nist-directwrite.jpg",
+      "source": "https://www.nist.gov/news-events/news/2023/04/nists-nanofab-reopens-its-doors-universities-industry-and-research",
+      "credit": "K. Dill / NIST 2023",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "Sample preparation for direct laser writer",
+      "modifications": "JPEG resizing only",
+      "bytes": 456746,
+      "sha256": "8f70ced02f9d55be9a7e378fad0a63e138aec64de7dc22f1a7745514a7a0ccea"
+    },
+    {
+      "filename": "nist-sputter.jpg",
+      "source": "https://www.nist.gov/news-events/news/2023/04/nists-nanofab-reopens-its-doors-universities-industry-and-research",
+      "credit": "K. Dill / NIST 2023",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "Intern at sputter tool",
+      "modifications": "JPEG resizing only",
+      "bytes": 330472,
+      "sha256": "111b3abc91c41aec491e8ebdb6cd425711c3762ccb84d8f06af5f509ce88e500"
+    },
+    {
+      "filename": "nist-ellipsometer.jpg",
+      "source": "https://www.nist.gov/news-events/news/2023/04/nists-nanofab-reopens-its-doors-universities-industry-and-research",
+      "credit": "K. Dill / NIST 2023",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "Ellipsometry operator",
+      "modifications": "JPEG resizing only",
+      "bytes": 481441,
+      "sha256": "40e3832305572bf3133d7d068a586f4c718ffe876de2e260b7b0a08a05a1ab64"
+    },
+    {
+      "filename": "nist-mask-aligner.jpg",
+      "source": "https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-abm-mask-contact-aligner",
+      "credit": "NIST NanoFab",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "ABM contact aligner",
+      "modifications": "JPEG conversion/resizing only",
+      "bytes": 64362,
+      "sha256": "60bac515916e122a970298794a276f489e777b4f92bd6c3bd9d04a30707491fe"
+    },
+    {
+      "filename": "nist-ebeam.jpg",
+      "source": "https://www.nist.gov/image/raith-ebpg-5200-electron-beam-lithography",
+      "credit": "NIST NanoFab",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "2026 Raith EBPG 5200+ electron-beam writer",
+      "modifications": "JPEG conversion/resizing only",
+      "bytes": 175031,
+      "sha256": "917533daca57439d539dd40617477c04e76fd8d039a5f365ad8403f92cece93a"
+    },
+    {
+      "filename": "nist-evaporator.jpg",
+      "source": "https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-denton-vacuum-infinity-22-electron-beam-and-thermal",
+      "credit": "NIST NanoFab",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "Denton evaporator",
+      "modifications": "JPEG conversion/resizing only",
+      "bytes": 179493,
+      "sha256": "b6778dbb7cb91b9086279ecde4d4b73614c4c33151c305378988c858541ad716"
+    },
+    {
+      "filename": "nist-ald.jpg",
+      "source": "https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-gemstar-atomic-layer-deposition",
+      "credit": "NIST NanoFab",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "Gemstar ALD",
+      "modifications": "JPEG conversion/resizing only",
+      "bytes": 129677,
+      "sha256": "88b4f369b28e8c0f022d21a8ee7e5a850a212cfca58f690e017943031cda6eea"
+    },
+    {
+      "filename": "nist-cvd.jpg",
+      "source": "https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-sandvik-lpcvd-silicon-nitride",
+      "credit": "NIST NanoFab",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "Sandvik LPCVD furnace",
+      "modifications": "JPEG conversion/resizing only",
+      "bytes": 51425,
+      "sha256": "16377e1f0b7fb757ba25aff36cc9d4844a342d55dca82fd205eca40540a7fe17"
+    },
+    {
+      "filename": "chaiken-spin-coater.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Spinner.jpg",
+      "credit": "Alison Chaiken / HP Labs; source color correction Selakant",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "context": "Wafer mounted on spin coater; no diameter asserted",
+      "modifications": "JPEG conversion only; source version color corrected",
+      "bytes": 57222,
+      "sha256": "4d19fc19768da0169d1d65085600c89b4703f2aa94845e24650b90a7feeb5019"
+    },
+    {
+      "filename": "choolakkal2024-fig2.png",
+      "source": "https://doi.org/10.1038/s41467-024-55007-1",
+      "credit": "Choolakkal et al., Nature Communications (2024), Fig. 2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "Measured BxC CVD step coverage; AR 10:1; paper-reported values",
+      "modifications": "Original full figure unmodified",
+      "bytes": 1124795,
+      "sha256": "9c4e4686b6abf8c9194b47d82a8af6007b8b612b1d44cc9098e5d28e14c2eb4f"
+    },
+    {
+      "filename": "choolakkal2024-detail.png",
+      "source": "https://doi.org/10.1038/s41467-024-55007-1",
+      "credit": "Choolakkal et al., Nature Communications (2024), Fig. 2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "Measured BxC CVD step coverage; AR 10:1; paper-reported values",
+      "modifications": "Explicit detail crop of rows d,e; no changes to measurements",
+      "bytes": 374330,
+      "sha256": "38f0a4cceca1174b803c147a2b1db51d79fde99ca008aca896d734c31c53332b"
+    }
+  ]
+}

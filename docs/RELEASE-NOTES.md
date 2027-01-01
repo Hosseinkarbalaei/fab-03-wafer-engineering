@@ -1,0 +1,2 @@
+# v0.1.0 public edition
+73 educational slides, 42 references, 30 3D models, six laboratory stages, 14 parameter sweeps and four original silent films (143s). All private classroom identifiers and borrowed/unneeded assets excluded. Text, measurements, source attribution and core viewer preserved. Original software MIT only; documentary assets retain their source rights. The private accepted edition is unchanged.
