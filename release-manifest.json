@@ -1,0 +1,17 @@
+{
+  "tag": "v0.1.0",
+  "edition": "public",
+  "archives": {
+    "Fab-Start-03-Public-Offline.zip": {
+      "bytes": 13282172,
+      "sha256": "d018b5dd6634954f72bfe2a25b88b4abe40e687ec805d046c7e07cf500c691eb",
+      "url": "https://github.com/Hosseinkarbalaei/fab-03-wafer-engineering/releases/download/v0.1.0/Fab-Start-03-Public-Offline.zip"
+    },
+    "Fab-Start-03-Public-Source.zip": {
+      "bytes": 26318010,
+      "sha256": "45321f39786ceac698a9343e17e4f837d4bf576794bb1a9dae503024f178ea0e",
+      "url": "https://github.com/Hosseinkarbalaei/fab-03-wafer-engineering/releases/download/v0.1.0/Fab-Start-03-Public-Source.zip"
+    }
+  },
+  "offline_html_sha256": "36baf2c3b92e32a77f95bded988c81c3b9978d3cd715fb424e5ac7aa47f503c0"
+}

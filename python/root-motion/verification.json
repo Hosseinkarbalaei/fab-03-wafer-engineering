@@ -1,0 +1,11 @@
+{
+  "independent_grid_samples": 40001,
+  "max_error_dc": 0.0,
+  "max_error_first": 2.220446049250313e-16,
+  "max_error_third": 6.661338147750939e-16,
+  "mean_intensity_passed_3": 0.47515818587186176,
+  "parseval_expected": 0.4751581858718617,
+  "CD_ratio": 0.6,
+  "DOF_ratio": 0.36,
+  "model_limitations": "1D coherent scalar on-axis hard pupil; mask amplitude centered rect; no off-axis, OPC, partial coherence, resist or process prediction."
+}
